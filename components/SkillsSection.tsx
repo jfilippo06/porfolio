@@ -4,93 +4,83 @@ export function SkillsSection() {
   return (
     <section
       id="sobre-mi"
-      className="py-12 sm:py-16 scroll-mt-16 border-t border-white/[0.07]"
+      className="py-14 sm:py-20 scroll-mt-16 border-t border-[#DCD7CC]"
     >
       <div className="max-w-6xl mx-auto px-5 sm:px-8">
-        <div className="mb-8 sm:mb-10">
-          <p className="text-xs font-mono uppercase tracking-[0.16em] text-[#71717a] mb-2">
-            Stack principal
-          </p>
-          <h2 className="text-3xl sm:text-4xl font-semibold text-[#f4f4f5] tracking-tight">
-            Herramientas con las que trabajo.
-          </h2>
-          <p className="mt-3 text-[#a1a1aa] text-base max-w-2xl">
-            Prefiero dominar a fondo dos ecosistemas en lugar de tocar diez por encima: web con Next.js y móvil con Flutter.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-          <div className="rounded-2xl border border-white/[0.08] bg-[#131316] p-7 sm:p-8">
-            <p className="text-xs font-mono text-[#71717a] mb-3">
-              01 · Web
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          {/* Left editorial intro + real track record */}
+          <div className="lg:col-span-5">
+            <p className="text-xs font-mono uppercase tracking-[0.16em] text-[#78716C] mb-2">
+              Especialización
             </p>
-            <h3 className="text-xl sm:text-2xl font-semibold text-[#f4f4f5] mb-3 tracking-tight">
-              Next.js, React y TypeScript
-            </h3>
-            <p className="text-sm text-[#a1a1aa] leading-relaxed mb-6">
-              Para landings rápidas, paneles administrativos y plataformas SaaS con buen SEO y código mantenible a largo plazo.
+            <h2 className="font-serif text-4xl sm:text-5xl text-[#171614] tracking-[-0.02em] leading-[1.05]">
+              Dos stacks, dominados a fondo.
+            </h2>
+            <p className="mt-4 text-sm sm:text-base text-[#57534E] leading-relaxed">
+              En lugar de prometer diez tecnologías distintas, concentro mi
+              trabajo en dos ecosistemas probados en producción: web moderna y
+              móvil multiplataforma.
             </p>
 
-            <ul className="space-y-2.5 text-sm text-[#a1a1aa]">
-              <li className="flex items-start gap-2.5">
-                <span className="text-[#52525b] select-none">—</span>
-                <span>App Router, Server Components y renderizado híbrido</span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <span className="text-[#52525b] select-none">—</span>
-                <span>Interfaces limpias y responsive con Tailwind CSS</span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <span className="text-[#52525b] select-none">—</span>
-                <span>APIs, autenticación, roles y bases de datos</span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <span className="text-[#52525b] select-none">—</span>
-                <span>SEO técnico y tiempos de carga cuidando Core Web Vitals</span>
-              </li>
-            </ul>
+            <div className="mt-8 pt-6 border-t border-[#DCD7CC] space-y-3 text-sm text-[#44403C]">
+              <p>
+                <strong className="font-semibold text-[#171614]">
+                  +750 contribuciones en GitHub
+                </strong>{" "}
+                en el último año, manteniendo repositorios activos propios y de
+                clientes.
+              </p>
+              <p className="text-xs text-[#78716C] leading-relaxed">
+                Trayectoria previa desarrollando software en equipos de producto
+                y empresas como Softico y Biyuyo.
+              </p>
+            </div>
           </div>
 
-          <div className="rounded-2xl border border-white/[0.08] bg-[#131316] p-7 sm:p-8">
-            <p className="text-xs font-mono text-[#71717a] mb-3">
-              02 · Móvil
-            </p>
-            <h3 className="text-xl sm:text-2xl font-semibold text-[#f4f4f5] mb-3 tracking-tight">
-              Flutter y Dart
-            </h3>
-            <p className="text-sm text-[#a1a1aa] leading-relaxed mb-6">
-              Para aplicaciones Android e iOS desde una sola base de código, con navegación fluida y despliegue en tiendas.
-            </p>
+          {/* Right stacked editorial specs */}
+          <div className="lg:col-span-7 divide-y divide-[#DCD7CC] border-t border-b border-[#DCD7CC]">
+            <div className="py-7">
+              <div className="flex flex-wrap items-baseline justify-between gap-2 mb-3">
+                <h3 className="font-serif text-2xl sm:text-3xl text-[#171614]">
+                  Next.js, React y TypeScript
+                </h3>
+                <span className="text-xs font-mono text-[#C44522]">
+                  01 · Plataforma Web
+                </span>
+              </div>
+              <p className="text-sm text-[#57534E] leading-relaxed mb-5">
+                Landings rápidas, paneles administrativos y plataformas SaaS
+                pensadas para escalar y mantenerse sin dolores de cabeza.
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-[#44403C]">
+                <span>— App Router y Server Components</span>
+                <span>— Interfaces limpias con Tailwind CSS</span>
+                <span>— APIs, autenticación y bases de datos</span>
+                <span>— SEO técnico y Core Web Vitals</span>
+              </div>
+            </div>
 
-            <ul className="space-y-2.5 text-sm text-[#a1a1aa]">
-              <li className="flex items-start gap-2.5">
-                <span className="text-[#52525b] select-none">—</span>
-                <span>Un solo proyecto para Android e iOS</span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <span className="text-[#52525b] select-none">—</span>
-                <span>Diseño Material 3 y componentes nativos</span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <span className="text-[#52525b] select-none">—</span>
-                <span>Integración con APIs REST y persistencia local</span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <span className="text-[#52525b] select-none">—</span>
-                <span>Empaquetado y publicación en Google Play Store</span>
-              </li>
-            </ul>
+            <div className="py-7">
+              <div className="flex flex-wrap items-baseline justify-between gap-2 mb-3">
+                <h3 className="font-serif text-2xl sm:text-3xl text-[#171614]">
+                  Flutter y Dart
+                </h3>
+                <span className="text-xs font-mono text-[#C44522]">
+                  02 · Apps Móviles
+                </span>
+              </div>
+              <p className="text-sm text-[#57534E] leading-relaxed mb-5">
+                Aplicaciones fluidas para Android e iOS desde una sola base de
+                código, listas para usuarios reales en tiendas oficiales.
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-[#44403C]">
+                <span>— Un solo proyecto para Android e iOS</span>
+                <span>— Material 3 y widgets nativos</span>
+                <span>— APIs REST y persistencia offline</span>
+                <span>— Publicación en Google Play Store</span>
+              </div>
+            </div>
           </div>
-        </div>
-
-        <div className="mt-8 pt-6 border-t border-white/[0.07] flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm text-[#a1a1aa]">
-          <p>
-            <span className="text-[#f4f4f5] font-medium">+750 contribuciones en GitHub</span>{" "}
-            en el último año, manteniendo proyectos propios y de clientes.
-          </p>
-          <p className="text-xs text-[#71717a]">
-            Experiencia previa en equipos de producto y empresas como Softico y Biyuyo.
-          </p>
         </div>
       </div>
     </section>

@@ -1,37 +1,78 @@
 import React from "react";
+import { ArrowDownRight } from "lucide-react";
 
 export function Hero() {
   return (
-    <section className="pt-14 pb-16 sm:pt-20 sm:pb-24 max-w-6xl mx-auto px-5 sm:px-8">
-      <div className="inline-flex items-center gap-2 text-xs text-[#a1a1aa] mb-7">
-        <span className="w-2 h-2 rounded-full bg-emerald-400" />
-        <span>Disponible para proyectos · Trabajo remoto desde Venezuela</span>
+    <section className="pt-10 pb-14 sm:pt-14 sm:pb-20 max-w-6xl mx-auto px-5 sm:px-8">
+      {/* Top editorial metadata strip */}
+      <div className="flex flex-wrap items-center justify-between gap-3 pb-8 sm:pb-10 text-xs font-mono text-[#78716C]">
+        <div className="inline-flex items-center gap-2 text-[#44403C]">
+          <span className="w-2 h-2 rounded-full bg-[#166534]" />
+          <span>Disponible para nuevos proyectos</span>
+        </div>
+        <div className="flex items-center gap-3">
+          <span>Next.js &amp; Flutter</span>
+          <span className="text-[#CFC9BC]">/</span>
+          <span>Carabobo, VE · Remoto</span>
+        </div>
       </div>
 
-      <h1 className="text-[2.5rem] sm:text-6xl md:text-[4.25rem] font-semibold tracking-[-0.03em] leading-[1.08] text-[#f4f4f5]">
-        Landings que convierten,
+      {/* Main editorial serif headline */}
+      <h1 className="font-serif text-[3.1rem] sm:text-[4.75rem] lg:text-[5.75rem] font-normal tracking-[-0.02em] leading-[0.98] text-[#171614]">
+        Landings que{" "}
+        <em className="italic text-[#C44522]">convierten</em>,
         <br />
-        <span className="text-[#8e8e93]">sistemas web y apps móviles.</span>
+        sistemas web y apps móviles.
       </h1>
 
-      <p className="mt-7 text-[#a1a1aa] text-base sm:text-lg font-normal leading-relaxed max-w-2xl">
-        Soy <span className="text-[#f4f4f5] font-medium">Jose Alvarez Filippo</span>. Desarrollo software con Next.js y Flutter. Ayudo a negocios y fundadores a llevar productos a producción, ordenar procesos internos y lanzar rápido sin vueltas innecesarias.
-      </p>
+      {/* 3-column masthead footer */}
+      <div className="mt-10 sm:mt-14 pt-8 border-t border-[#DCD7CC] grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+        <div className="md:col-span-5">
+          <p className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#78716C] mb-2.5">
+            Sobre mí
+          </p>
+          <p className="text-[15px] sm:text-base text-[#44403C] leading-relaxed">
+            Soy <strong className="font-semibold text-[#171614]">Jose Alvarez Filippo</strong>.
+            Construyo software de punta a punta para negocios y fundadores que
+            necesitan lanzar rápido, ordenar su operación y salir a producción
+            sin capas intermedias.
+          </p>
+        </div>
 
-      <div className="mt-9 flex flex-wrap items-center gap-4">
-        <a
-          href="#trabajo"
-          className="text-sm font-medium text-[#0b0b0c] bg-[#f4f4f5] hover:bg-white px-5 py-2.5 rounded-lg transition-colors"
-        >
-          Ver proyectos en producción
-        </a>
-        <a
-          href="#contacto"
-          className="text-sm font-medium text-[#d4d4d8] hover:text-white border border-white/[0.12] hover:border-white/[0.24] px-5 py-2.5 rounded-lg transition-colors flex items-center gap-1.5"
-        >
-          <span>Hablemos</span>
-          <span aria-hidden="true">→</span>
-        </a>
+        <div className="md:col-span-3 md:border-l md:border-[#DCD7CC] md:pl-6">
+          <p className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#78716C] mb-2.5">
+            En producción
+          </p>
+          <ul className="space-y-1 text-sm text-[#44403C]">
+            <li>Academia INOQUA</li>
+            <li>Inocuidad Sin Fronteras</li>
+            <li>Clasificados 180 (Google Play)</li>
+          </ul>
+        </div>
+
+        <div className="md:col-span-4 md:border-l md:border-[#DCD7CC] md:pl-6 flex flex-col items-start gap-3">
+          <p className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#78716C]">
+            Empezar un proyecto
+          </p>
+          <div className="flex flex-wrap items-center gap-3 w-full">
+            <a
+              href="#cotizar"
+              className="inline-flex items-center gap-2 text-sm font-medium text-[#FAF8F4] bg-[#C44522] hover:bg-[#A83718] px-5 py-2.5 rounded-md transition-colors"
+            >
+              <span>Cotizar por WhatsApp</span>
+              <ArrowDownRight className="w-4 h-4" />
+            </a>
+            <a
+              href="#trabajo"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-[#171614] hover:text-[#C44522] border border-[#DCD7CC] hover:border-[#C44522] bg-[#FAF8F4] px-4 py-2.5 rounded-md transition-colors"
+            >
+              Ver trabajo
+            </a>
+          </div>
+          <p className="text-xs text-[#78716C]">
+            Precio cerrado · Entregas semanales · Trato directo
+          </p>
+        </div>
       </div>
     </section>
   );

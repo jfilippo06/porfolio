@@ -15,50 +15,59 @@ export function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-[#0b0b0c]/85 backdrop-blur-md border-b border-white/[0.07]">
-      <div className="max-w-6xl mx-auto px-5 sm:px-8 h-14 flex items-center justify-between">
+    <header className="sticky top-0 z-40 w-full bg-[#F4F1EA]/90 backdrop-blur-md border-b border-[#DCD7CC]">
+      <div className="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
         <a
           href="#"
-          className="text-sm font-medium text-[#f4f4f5] tracking-tight hover:text-white transition-colors"
+          className="font-serif text-2xl tracking-[-0.01em] text-[#171614] hover:text-[#C44522] transition-colors"
         >
           Jose Filippo
         </a>
 
-        <nav className="hidden md:flex items-center gap-7 text-[13px] text-[#a1a1aa]">
-          <a href="#trabajo" className="hover:text-[#f4f4f5] transition-colors">
+        <nav className="hidden md:flex items-center gap-7 text-[13px] font-medium text-[#57534E]">
+          <a href="#trabajo" className="hover:text-[#171614] transition-colors">
             Trabajo
           </a>
-          <a href="#servicios" className="hover:text-[#f4f4f5] transition-colors">
+          <a href="#servicios" className="hover:text-[#171614] transition-colors">
             Servicios
           </a>
-          <a href="#sobre-mi" className="hover:text-[#f4f4f5] transition-colors">
+          <a href="#cotizar" className="hover:text-[#171614] transition-colors">
+            Cotizar
+          </a>
+          <a href="#sobre-mi" className="hover:text-[#171614] transition-colors">
             Stack
           </a>
-          <a href="#proceso" className="hover:text-[#f4f4f5] transition-colors">
+          <a href="#proceso" className="hover:text-[#171614] transition-colors">
             Proceso
-          </a>
-          <a href="#contacto" className="hover:text-[#f4f4f5] transition-colors">
-            Contacto
           </a>
         </nav>
 
-        <button
-          onClick={handleCopy}
-          type="button"
-          className="text-xs font-medium text-[#d4d4d8] hover:text-white bg-white/[0.05] hover:bg-white/[0.1] border border-white/[0.08] px-3 py-1.5 rounded-lg transition-colors flex items-center gap-1.5 cursor-pointer"
-        >
-          {copied ? (
-            <>
-              <Check className="w-3.5 h-3.5 text-emerald-400" />
-              <span className="text-emerald-400">Enlace copiado</span>
-            </>
-          ) : (
-            <>
-              <Copy className="w-3.5 h-3.5 text-[#a1a1aa]" />
-              <span>Copiar enlace</span>
-            </>
-          )}
-        </button>
+        <div className="flex items-center gap-2.5">
+          <button
+            onClick={handleCopy}
+            type="button"
+            className="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium text-[#57534E] hover:text-[#171614] border border-[#DCD7CC] hover:border-[#B5AEA0] bg-[#FAF8F4] px-3 py-2 rounded-md transition-colors cursor-pointer"
+          >
+            {copied ? (
+              <>
+                <Check className="w-3.5 h-3.5 text-[#166534]" />
+                <span className="text-[#166534]">Copiado</span>
+              </>
+            ) : (
+              <>
+                <Copy className="w-3.5 h-3.5 text-[#78716C]" />
+                <span>Copiar enlace</span>
+              </>
+            )}
+          </button>
+
+          <a
+            href="#cotizar"
+            className="text-xs font-medium text-[#FAF8F4] bg-[#171614] hover:bg-[#C44522] px-4 py-2 rounded-md transition-colors"
+          >
+            Hablemos
+          </a>
+        </div>
       </div>
     </header>
   );
