@@ -25,7 +25,7 @@ export function SkillsSection() {
             <div className="mt-8 pt-6 border-t border-[#DCD7CC] space-y-3 text-sm text-[#44403C]">
               <p>
                 <strong className="font-semibold text-[#171614]">
-                  +750 contribuciones en GitHub
+                  +1,100 contribuciones en GitHub
                 </strong>{" "}
                 en el último año, manteniendo repositorios activos propios y de
                 clientes.

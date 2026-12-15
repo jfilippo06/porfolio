@@ -29,6 +29,22 @@ export function Footer() {
           >
             GitHub
           </a>
+          <a
+            href="https://www.instagram.com/filippo.dev/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-[#171614] transition-colors"
+          >
+            Instagram
+          </a>
+          <a
+            href="https://www.tiktok.com/@filippo.dev"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-[#171614] transition-colors"
+          >
+            TikTok
+          </a>
           <span className="text-[#CFC9BC]">|</span>
           <a
             href="https://www.academiainoqua.com/"

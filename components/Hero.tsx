@@ -1,5 +1,6 @@
 import React from "react";
 import { ArrowDownRight } from "lucide-react";
+import { SocialLinks } from "@/components/SocialLinks";
 
 export function Hero() {
   return (
@@ -72,6 +73,10 @@ export function Hero() {
           <p className="text-xs text-[#78716C]">
             Precio cerrado · Entregas semanales · Trato directo
           </p>
+
+          <div className="pt-3 border-t border-[#E5E0D6] w-full">
+            <SocialLinks />
+          </div>
         </div>
       </div>
     </section>

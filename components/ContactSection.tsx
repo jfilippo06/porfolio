@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { Copy, Check, Mail, MessageCircle, ArrowUpRight } from "lucide-react";
+import { SocialLinks } from "@/components/SocialLinks";
 
 export function ContactSection() {
   const [copied, setCopied] = useState(false);
@@ -62,26 +63,7 @@ export function ContactSection() {
             </a>
 
             <div className="pt-2 flex flex-wrap items-center justify-between gap-4 text-xs font-mono text-[#57534E]">
-              <div className="flex items-center gap-5">
-                <a
-                  href="https://www.linkedin.com/in/jose-angel-alvarez-filippo"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[#C44522] transition-colors inline-flex items-center gap-1"
-                >
-                  <span>LinkedIn</span>
-                  <ArrowUpRight className="w-3 h-3" />
-                </a>
-                <a
-                  href="https://github.com/jfilippo06/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[#C44522] transition-colors inline-flex items-center gap-1"
-                >
-                  <span>GitHub</span>
-                  <ArrowUpRight className="w-3 h-3" />
-                </a>
-              </div>
+              <SocialLinks />
 
               <button
                 onClick={handleCopy}
