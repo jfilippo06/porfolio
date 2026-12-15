@@ -4,7 +4,7 @@ export interface Project {
   subtitle: string;
   description: string;
   badge: string;
-  accent: "amber" | "blue" | "emerald";
+  domain: string;
   year: string;
   techStack: string[];
   liveUrl: string;
@@ -15,39 +15,39 @@ export const projectsData: Project[] = [
   {
     id: "academia-inoqua",
     title: "Academia INOQUA",
-    subtitle: "Plataforma SaaS de capacitación online · B2B y B2C",
+    subtitle: "Plataforma de capacitación online · B2B y B2C",
     badge: "Next.js · SaaS",
-    accent: "amber",
+    domain: "academiainoqua.com",
     year: "2026",
     description:
-      "Plataforma completa de capacitación online en inocuidad alimentaria. Cuenta con cursos interactivos, auto-evaluaciones, generación automática de certificados, analíticas de avance para empresas y reportes exportables para auditorías oficiales. Arquitectura moderna basada en Next.js con Server Components.",
-    techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Sentry", "SSR"],
+      "Plataforma de formación en inocuidad alimentaria usada por empresas y alumnos individuales. Incluye cursos interactivos, evaluaciones, emisión automática de certificados, seguimiento de progreso por equipo y reportes exportables para auditorías.",
+    techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Sentry"],
     liveUrl: "https://www.academiainoqua.com/",
     featured: true,
   },
   {
     id: "inocuidad-sin-fronteras",
     title: "Inocuidad Sin Fronteras",
-    subtitle: "Landing para seminario internacional",
+    subtitle: "Sitio oficial de seminario internacional",
     badge: "Next.js · Evento",
-    accent: "blue",
+    domain: "inocuidadsinfronteras.com",
     year: "2026",
     description:
-      "Sitio web oficial del evento de inocuidad en Santa Cruz, Bolivia. Carrusel interactivo de ponentes internacionales (FSSC Foundation), cronograma detallado, formulario de inscripción y diseño responsive de alto impacto.",
-    techStack: ["React", "TypeScript", "Tailwind CSS", "SEO", "Micro-animations"],
+      "Web oficial del evento de inocuidad en Santa Cruz, Bolivia. Presenta ponentes internacionales (FSSC Foundation), agenda completa por bloques y formulario directo de inscripción.",
+    techStack: ["React", "TypeScript", "Tailwind CSS", "SEO"],
     liveUrl: "https://inocuidadsinfronteras.com/",
     featured: false,
   },
   {
     id: "clasificados-180",
     title: "Clasificados 180",
-    subtitle: "App móvil de clasificados breves",
+    subtitle: "App móvil de anuncios breves",
     badge: "Flutter · Android",
-    accent: "emerald",
+    domain: "play.google.com",
     year: "Google Play",
     description:
-      "App publicada en Play Store. Formato de micro-anuncios de 180 caracteres para compraventa, alquileres y servicios. Construida con Flutter, renderizado nativo a 60 FPS y Material Design 3.",
-    techStack: ["Flutter", "Dart", "REST APIs", "Material 3", "Play Store"],
+      "Aplicación publicada en Google Play con formato de anuncios cortos de hasta 180 caracteres para compraventa, alquileres y servicios. Desarrollada en Flutter con interfaz Material 3.",
+    techStack: ["Flutter", "Dart", "REST APIs", "Material 3"],
     liveUrl:
       "https://play.google.com/store/apps/details?id=com.clasificados180.anuncios&hl=es_VE&pli=1",
     featured: false,
