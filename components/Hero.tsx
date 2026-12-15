@@ -59,7 +59,7 @@ export function Hero() {
               href="#cotizar"
               className="inline-flex items-center gap-2 text-sm font-medium text-[#FAF8F4] bg-[#C44522] hover:bg-[#A83718] px-5 py-2.5 rounded-md transition-colors"
             >
-              <span>Cotizar por WhatsApp</span>
+              <span>Cotizar proyecto</span>
               <ArrowDownRight className="w-4 h-4" />
             </a>
             <a

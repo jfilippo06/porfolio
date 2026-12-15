@@ -99,7 +99,7 @@ export function ServicesSection() {
   const activeInfo =
     SERVICES.find((s) => s.id === selectedService) || CONSULTA_OPTION;
 
-  const messageText = `Hola Jose, vi tu portafolio y me interesa conversar sobre: ${activeInfo.shortLabel}. Punto de partida: ${selectedStage}. Plazo estimado: ${selectedTimeline}. ¿Podemos revisar alcance y presupuesto?`;
+  const messageText = `Hola Jose, vi tu portafolio y quiero cotizar: ${activeInfo.shortLabel}. Punto de partida: ${selectedStage}. Plazo ideal: ${selectedTimeline}.`;
 
   const whatsappUrl = `https://wa.me/584123015399?text=${encodeURIComponent(
     messageText
@@ -288,17 +288,12 @@ export function ServicesSection() {
               </div>
             </div>
 
-            {/* Right: Printed brief preview */}
+            {/* Right: Direct WhatsApp CTA & brief preview */}
             <div className="lg:col-span-5 rounded-xl border border-[#DCD7CC] bg-[#F4F1EA] p-6 flex flex-col justify-between gap-6">
               <div>
-                <div className="flex items-center justify-between pb-3 border-b border-[#DCD7CC] text-xs font-mono text-[#78716C]">
-                  <span>Resumen listo</span>
-                  <span className="text-[#C44522]">{activeInfo.timeline}</span>
-                </div>
-
-                <dl className="mt-4 space-y-2.5 text-xs">
+                <dl className="space-y-2.5 text-xs pb-4 border-b border-[#DCD7CC]">
                   <div className="flex justify-between gap-4">
-                    <dt className="text-[#78716C] font-mono">Tipo</dt>
+                    <dt className="text-[#78716C] font-mono">Proyecto</dt>
                     <dd className="text-[#171614] font-medium text-right">
                       {activeInfo.shortLabel}
                     </dd>
@@ -311,7 +306,7 @@ export function ServicesSection() {
                   </div>
                 </dl>
 
-                <div className="mt-5 p-3.5 rounded-lg bg-[#FAF8F4] border border-[#E5E0D6]">
+                <div className="mt-4 p-3.5 rounded-lg bg-[#FAF8F4] border border-[#E5E0D6]">
                   <p className="text-[11px] font-mono text-[#78716C] mb-1.5">
                     Mensaje que se enviará:
                   </p>
@@ -342,6 +337,10 @@ export function ServicesSection() {
                   <Mail className="w-3.5 h-3.5" />
                   <span>O enviarlo por correo a jfilippo04@gmail.com</span>
                 </a>
+
+                <p className="text-[11px] text-center text-[#78716C] pt-1">
+                  Te respondo directo en menos de 24 horas.
+                </p>
               </div>
             </div>
           </div>
